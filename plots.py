@@ -44,7 +44,10 @@ for s in sets:
         if control[0] == s:
             sum += float(control[1])
             n += 1
-    avg = sum/n
+    if n > 0:    
+        avg = sum/n
+    else:
+        avg = 220000
     for treatment in Treatments:
         if treatment[0] == s:
             treatment[5] = treatment[5]/avg
@@ -55,7 +58,7 @@ fig2,ax2 = plt.subplots()
 
 
 
-linestyles = itertools.cycle(['solid', 'dashed'])
+linestyles = itertools.cycle(['solid', 'dashed', 'dotted'])
 markers = itertools.cycle(['o','^','s'])
 for wavelength in wavelengths:
     if wavelength != 'NA':
@@ -65,7 +68,7 @@ for wavelength in wavelengths:
             fluences =[]
             survivals = []
             wave_pulses =[]
-            if pulse_count == '100000' or pulse_count == '10000' or pulse_count == '1000':
+            if pulse_count == '100000' or pulse_count == '10000' or pulse_count == '851' or pulse_count == '8506':
                 for treatment in Treatments:
                     if treatment[2] == wavelength and treatment[4] == pulse_count and treatment[7] != 'subtilis':
                         try:
@@ -77,33 +80,33 @@ for wavelength in wavelengths:
                             wave_pulses.append(pulse_count)
                         except:
                             pass
-                
-                fs = set(fluences[i] for i in range(len(fluences)))
-                avg_survival_per_fluence = []
-                fs = sorted(fs)
-                maxs = []
-                mins = []
-                for f in fs:
-                    sum = 0
-                    n = 0
-                    max = 0
-                    min = 1
-                    for i in range(len(fluences)):
-                        if f == fluences[i]:
-                            sum += survivals[i]
-                            n += 1
-                            if survivals[i] < min :
-                                min = survivals[i]
-                            if survivals[i] > max :
-                                max = survivals[i]
-                    avg = sum/n
-                    avg_survival_per_fluence.append(avg)
-                    maxs.append((max-avg))
-                    mins.append((avg-min))
-                errors = [mins,maxs]
-                # ax.plot(list(fs),avg_survival_per_fluence,label=f'{wavelength} nm {pulse_count}pulses')
-                ax.errorbar(list(fs),avg_survival_per_fluence,yerr=errors,capsize=6,label=f'{wavelength}nm {pulse_count}pulses', linestyle=linestyle, marker=marker)
-                ax2.plot(list(fs),avg_survival_per_fluence,label=f'{wavelength}nm {pulse_count}pulses', linestyle=linestyle, marker=marker)
+                if len(fluences) > 0 and len(survivals) > 0:
+                    fs = set(fluences[i] for i in range(len(fluences)))
+                    avg_survival_per_fluence = []
+                    fs = sorted(fs)
+                    maxs = []
+                    mins = []
+                    for f in fs:
+                        sum = 0
+                        n = 0
+                        max = 0
+                        min = 1
+                        for i in range(len(fluences)):
+                            if f == fluences[i]:
+                                sum += survivals[i]
+                                n += 1
+                                if survivals[i] < min :
+                                    min = survivals[i]
+                                if survivals[i] > max :
+                                    max = survivals[i]
+                        avg = sum/n
+                        avg_survival_per_fluence.append(avg)
+                        maxs.append((max-avg))
+                        mins.append((avg-min))
+                    errors = [mins,maxs]
+                    # ax.plot(list(fs),avg_survival_per_fluence,label=f'{wavelength} nm {pulse_count}pulses')
+                    ax.errorbar(list(fs),avg_survival_per_fluence,yerr=errors,capsize=6,label=f'{wavelength}nm {pulse_count}pulses', linestyle=linestyle, marker=marker)
+                    ax2.plot(list(fs),avg_survival_per_fluence,label=f'{wavelength}nm {pulse_count}pulses', linestyle=linestyle, marker=marker)
 ax.set_yscale('log')
 ax2.set_yscale('log')
 ax.axhline(y=1e-6, color='r', linestyle='--', label='No Survival')
@@ -124,6 +127,142 @@ ax2.legend(loc ='upper center', bbox_to_anchor=(.5, -0.15), ncol = 3, frameon=Fa
 fig2.savefig(f'plots/wavelength_survival_avg.png')
 plt.close(fig2)
 plt.close(fig)
+
+
+#Comparing 10000/8506 for each wavelength
+fig, ax = plt.subplots()
+for wavelength in wavelengths:
+    linestyle = next(linestyles)
+    if wavelength != 'NA':
+        for pulse_count in pulse_counts:
+
+            if pulse_count == '10000' or pulse_count == '8506':
+                marker = next(markers)
+                fluences = []
+                survival = []
+                for treatment in Treatments:
+                    if treatment[2] == wavelength and treatment[4] == pulse_count and treatment[7] != 'subtilis':
+                        try:
+                            fluences.append(float(treatment[3]))
+                            if float(treatment[5]) == 0:
+                                survival.append(float(1e-6))
+                            else:
+                                survival.append(float(treatment[5]))
+                        except:
+                            pass
+                if len(fluences) > 0 and len(survival) > 0:
+                    fs = set(fluences)
+                    avg_survival_per_fluence = []
+                    fs = sorted(fs)
+                    for f in fs:
+                        sum = 0
+                        n = 0
+                        for i in range(len(fluences)):
+                            if f == fluences[i]:
+                                sum += survival[i]
+                                n += 1
+                        avg = sum/n
+                        avg_survival_per_fluence.append(avg)
+                    ax.plot(list(fs),avg_survival_per_fluence,label=f'{wavelength}nm {pulse_count}pulses', linestyle=linestyle, marker=marker)
+ax.set_yscale('log')
+ax.axhline(y=1e-6, color='r', linestyle='--', label='No Survival')
+ax.set_title(f'Wavelength Survival Comparison of 10000 and 8506 Pulses')
+ax.legend()
+plt.xlabel('Fluence')
+plt.ylabel('Survival Fraction')
+fig.savefig(f'plots/wavelength_survival_comparison_10000_8506.png')
+plt.close(fig)
+
+#Comparing 1000/851 for each wavelength
+fig, ax = plt.subplots()
+for wavelength in wavelengths:
+    linestyle = next(linestyles)
+    if wavelength != 'NA':
+        for pulse_count in pulse_counts:
+
+            if pulse_count == '1000' or pulse_count == '851':
+                marker = next(markers)
+                fluences = []
+                survival = []
+                for treatment in Treatments:
+                    if treatment[2] == wavelength and treatment[4] == pulse_count and treatment[7] != 'subtilis':
+                        try:
+                            fluences.append(float(treatment[3]))
+                            if float(treatment[5]) == 0:
+                                survival.append(float(1e-6))
+                            else:
+                                survival.append(float(treatment[5]))
+                        except:
+                            pass
+                if len(fluences) > 0 and len(survival) > 0:
+                    fs = set(fluences)
+                    avg_survival_per_fluence = []
+                    fs = sorted(fs)
+                    for f in fs:
+                        sum = 0
+                        n = 0
+                        for i in range(len(fluences)):
+                            if f == fluences[i]:
+                                sum += survival[i]
+                                n += 1
+                        avg = sum/n
+                        avg_survival_per_fluence.append(avg)
+                    ax.plot(list(fs),avg_survival_per_fluence,label=f'{wavelength}nm {pulse_count}pulses', linestyle=linestyle, marker=marker)
+ax.set_yscale('log')
+ax.axhline(y=1e-6, color='r', linestyle='--', label='No Survival')
+ax.set_title(f'Wavelength Survival Comparison of 1000 and 851 Pulses')
+ax.legend()
+plt.xlabel('Fluence')
+plt.ylabel('Survival Fraction')
+fig.savefig(f'plots/wavelength_survival_comparison_1000_851.png')
+plt.close(fig)
+
+#comparing 100000 for each wavelength
+fig, ax = plt.subplots()
+for wavelength in wavelengths:
+    linestyle = next(linestyles)
+    if wavelength != 'NA':
+        for pulse_count in pulse_counts:
+            if pulse_count == '100000':
+                marker = next(markers)
+                fluences = []
+                survival = []
+                for treatment in Treatments:
+                    if treatment[2] == wavelength and treatment[4] == pulse_count and treatment[7] != 'subtilis':
+                        try:
+                            fluences.append(float(treatment[3]))
+                            if float(treatment[5]) == 0:
+                                survival.append(float(1e-6))
+                            else:
+                                survival.append(float(treatment[5]))
+                        except:
+                            pass
+                if len(fluences) > 0 and len(survival) > 0:
+                    fs = set(fluences)
+                    avg_survival_per_fluence = []
+                    fs = sorted(fs)
+                    for f in fs:
+                        sum = 0
+                        n = 0
+                        for i in range(len(fluences)):
+                            if f == fluences[i]:
+                                sum += survival[i]
+                                n += 1
+                        avg = sum/n
+                        avg_survival_per_fluence.append(avg)
+                    ax.plot(list(fs),avg_survival_per_fluence,label=f'{wavelength}nm {pulse_count}pulses', linestyle=linestyle, marker=marker)
+ax.set_yscale('log')
+ax.axhline(y=1e-6, color='r', linestyle='--',   label='No Survival')
+ax.set_title(f'Wavelength Survival Comparison of 100000 Pulses')
+ax.legend()
+plt.xlabel('Fluence')
+plt.ylabel('Survival Fraction')
+fig.savefig(f'plots/wavelength_survival_comparison_100000.png')
+plt.close(fig)
+
+
+
+
 
 #Reptition Rate with error bar per set
 for wavelength in wavelengths:
@@ -211,7 +350,7 @@ for wavelength in wavelengths:
                 plt.legend()
                 plt.savefig(f'plots/Wavelength_{wavelength}_PulseCount_{pulse_count}.png')
                 plt.close(fig)
-for set in sets:
+for s in sets:
     set_fluences = []
     set_pulses = []
     set_survival = []
@@ -219,7 +358,7 @@ for set in sets:
         fluences = []
         survival = []
         for treatment in Treatments:
-            if treatment[0] == set and treatment[4] == pulse_count:
+            if treatment[0] == s and treatment[4] == pulse_count:
                 try:
                     fluences.append(float(treatment[3]))
                     if float(treatment[5]) == 0:
@@ -237,15 +376,59 @@ for set in sets:
         ax.scatter(set_fluences[i], set_survival[i], label=set_pulses[i])
     ax.set_yscale('log')
     plt.axhline(y=1e-6, color='r', linestyle='--', label='No Survival')
-    plt.title(f'Set: {set}')
+    plt.title(f'Set: {s}')
     plt.xlabel('Fluence')
     plt.ylabel('Survival Fraction')
     plt.legend(ncol= 2)
-    plt.savefig(f'plots/Set_{set}.png')
+    plt.savefig(f'plots/Set_{s}.png')
     plt.close(fig)
 
+for s in sets:
+    if s == "AC":
+        linestyles = itertools.cycle(['solid', 'dashed'])
+        markers = itertools.cycle(['o','^','s'])
+        fig, ax = plt.subplots()
+        for wavelength in wavelengths:
+            linestyle = next(linestyles)
+            if wavelength != 'NA':
+                for pulse_count in pulse_counts:
+                    marker = next(markers)
+                    fluences = []
+                    survival = []
+                    for treatment in Treatments:
+                        if treatment[0] == s and treatment[2] == wavelength and treatment[4] == pulse_count:
+                            try:
+                                fluences.append(float(treatment[3]))
+                                if float(treatment[5]) == 0:
+                                    survival.append(float(1e-6))
+                                else:
+                                    survival.append(float(treatment[5]))
+                            except:
+                                    pass
+                    if len(fluences) > 0 and len(survival) > 0:
+                        fs = set(fluences)
+                        avg_survival_per_fluence = []
+                        fs = sorted(fs)
+                        for f in fs:
+                            sum = 0
+                            n = 0
+                            for i in range(len(fluences)):
+                                if f == fluences[i]:
+                                    sum += survival[i]
+                                    n += 1
+                            avg = sum/n
+                            avg_survival_per_fluence.append(avg)
+                        ax.plot(list(fs),avg_survival_per_fluence,label=f'{wavelength}nm {pulse_count}pulses', linestyle=linestyle, marker=marker)
 
 
+        ax.set_yscale('log')
+        ax.legend()
+        plt.axhline(y=1e-6, color='r', linestyle='--', label='No Survival')
+        plt.title(f'Huntsville No Burst')
+        plt.xlabel('Fluence')
+        plt.ylabel('Survival Fraction')
+        plt.savefig(f'plots/Huntsville_No_Burst.png')
+        plt.close(fig)
 
 
 
