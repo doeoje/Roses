@@ -39,13 +39,14 @@ def get_controls():
 def get_treatments():
     data, metadata = read_data_and_metadata()
     treatments = []
-    for m in metadata[1:]:
-        for d in data[1:]:
+    for m in metadata:
+        for d in data:
             if m[0] == d[0] and m[1] == d[4]:
                 try:
                     survival_fraction = float(d[3])
+                    fluence = float(m[3])
                     if d[5] == 'yes':
-                        treatments.append([m[0], m[1], m[2], m[3], m[4], survival_fraction, d[9], d[10],d[11]])
+                        treatments.append([m[0], m[1], m[2], fluence, m[4], survival_fraction, d[9], d[10],d[11]])
                 except:
                     pass
     sets = sorted(set(treatments[i][0] for i in range(len(treatments))))
@@ -64,9 +65,9 @@ def get_treatments():
             else:
                 avg = 220000
             for treatment in treatments:
-                if treatment[0] == s and treatment[7] == b:
-                    treatment[5] = treatment[5]/avg
-                if treatment[0] == s and treatment == b and treatment[5] ==0:
+                if treatment[0] == s and treatment[7] == b and treatment[5] ==0:
                     treatment[5] = 1/avg
+                elif treatment[0] == s and treatment[7] == b:
+                    treatment[5] = treatment[5]/avg
                 
     return treatments
