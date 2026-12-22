@@ -1,0 +1,55 @@
+Set,Species,Limit of Detection
+T,pumilus,220000
+T,Subtilis,160666.66666666666
+T,spizizenii,220000
+T,pumilus dense,220000
+T,pumilus sparse,220000
+T,spizizenii sparse,220000
+U,pumilus,220000
+U,Subtilis,108666.66666666667
+U,spizizenii,220000
+U,pumilus dense,220000
+U,pumilus sparse,220000
+U,spizizenii sparse,220000
+V,pumilus,220000
+V,Subtilis,108333.33333333333
+V,spizizenii,220000
+V,pumilus dense,220000
+V,pumilus sparse,220000
+V,spizizenii sparse,220000
+W,pumilus,220000
+W,Subtilis,99333.33333333333
+W,spizizenii,220000
+W,pumilus dense,220000
+W,pumilus sparse,220000
+W,spizizenii sparse,220000
+Z,pumilus,220000
+Z,Subtilis,1680000.0
+Z,spizizenii,220000
+Z,pumilus dense,220000
+Z,pumilus sparse,220000
+Z,spizizenii sparse,220000
+AA,pumilus,218666.66666666666
+AA,Subtilis,220000
+AA,spizizenii,193000.0
+AA,pumilus dense,161666666.66666666
+AA,pumilus sparse,220000
+AA,spizizenii sparse,220000
+AB,pumilus,220000
+AB,Subtilis,220000
+AB,spizizenii,220000
+AB,pumilus dense,200666666.66666666
+AB,pumilus sparse,77000.0
+AB,spizizenii sparse,171333.33333333334
+AC,pumilus,220000
+AC,Subtilis,955000.0
+AC,spizizenii,220000
+AC,pumilus dense,220000
+AC,pumilus sparse,220000
+AC,spizizenii sparse,220000
+AD,pumilus,220000
+AD,Subtilis,220000
+AD,spizizenii,220000
+AD,pumilus dense,220000
+AD,pumilus sparse,220000
+AD,spizizenii sparse,220000

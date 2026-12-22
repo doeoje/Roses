@@ -1,0 +1,52 @@
+﻿Set,Treatment,SampleID,AssayDate,CFUpermL,Treated,Inoculated,Coupon,InoculumConcentration,Comment,ctrl,survival,Burst,Wavelength,Fluence,PulseCount,Spacing,PulseWidth,PulseEnergy,SpotRadius,SetTitle,SourceFile,undiluted,1,2,3,4,5,CFU/mL,mls of undiluted peel solution in counted plates,LOD
+Y,A,1,NA,283000,yes,yes,yes,220000,spizizenii sparse,188000,1.505319149,2,1030,0.02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,245,38,NA,283000,NA,5.37E-06
+Y,AA,27,NA,193000,yes,yes,yes,220000,spizizenii sparse,188000,1.026595745,4,1030,0.04,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,178,15,NA,193000,NA,5.37E-06
+Y,B,2,NA,155000,yes,yes,yes,220000,spizizenii sparse,188000,0.824468085,2,1030,2.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,141,14,NA,155000,NA,5.37E-06
+Y,BB,28,NA,66000,yes,yes,yes,220000,spizizenii sparse,188000,0.35106383,4,1030,4.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,60,6,NA,66000,NA,5.37E-06
+Y,C,3,NA,241000,yes,yes,yes,220000,spizizenii sparse,188000,1.281914894,2,1030,3.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,217,24,NA,241000,NA,5.37E-06
+Y,CC,29,NA,202000,yes,yes,yes,220000,spizizenii sparse,188000,1.074468085,4,1030,0.05,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,176,26,NA,202000,NA,5.37E-06
+Y,D,4,NA,199000,yes,yes,yes,220000,spizizenii sparse,188000,1.058510638,2,1030,3.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,175,24,NA,199000,NA,5.37E-06
+Y,DD,30,NA,229000,yes,yes,yes,220000,spizizenii sparse,188000,1.218085106,4,1030,5.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,201,28,NA,229000,NA,5.37E-06
+Y,E,5,NA,212000,yes,yes,yes,220000,spizizenii sparse,188000,1.127659574,2,1030,0.04,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,189,23,NA,212000,NA,5.37E-06
+Y,EE,31,NA,227000,yes,yes,yes,220000,spizizenii sparse,188000,1.207446809,4,1030,0.06,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,211,16,NA,227000,NA,5.37E-06
+Y,F,6,NA,111000,yes,yes,yes,220000,spizizenii sparse,188000,0.590425532,2,1030,4.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,103,8,NA,111000,NA,5.37E-06
+Y,FF,32,NA,145000,yes,yes,yes,220000,spizizenii sparse,188000,0.771276596,4,1030,6.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,130,15,NA,145000,NA,5.37E-06
+Y,G,7,NA,125000,yes,yes,yes,220000,spizizenii sparse,188000,0.664893617,2,1030,0.05,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,110,15,NA,125000,NA,5.37E-06
+Y,GG,33,NA,152000,yes,yes,yes,220000,spizizenii sparse,188000,0.808510638,4,1030,7.00E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,141,11,NA,152000,NA,5.37E-06
+Y,H,8,NA,169000,yes,yes,yes,220000,spizizenii sparse,188000,0.89893617,2,1030,5.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,151,18,NA,169000,NA,5.37E-06
+Y,HH,34,NA,5no,yes,yes,220000,spizizenii sparse,188000,1.446808511,NA,NA,NA,NA,NA,NA,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,251,21,NA,272000,NA,5.37E-06
+Y,I,9,NA,152000,yes,yes,yes,220000,spizizenii sparse,188000,0.808510638,2,1030,0.06,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,136,16,NA,152000,NA,5.37E-06
+Y,II,37,NA,424.2424242,yes,yes,yes,220000,spizizenii dense,1883333.333,2.25E-04,NA,515,1.50E-02,10000,NA,170,NA,NA,burst and dense coupons,Set Y.xlsx,346,39,3,0,0,NA,424.2424242,NA,5.36E-07
+Y,J,10,NA,168000,yes,yes,yes,220000,spizizenii sparse,188000,0.893617021,2,1030,6.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,143,25,NA,168000,NA,5.37E-06
+Y,JJ,38,NA,170.7070707,yes,yes,yes,220000,spizizenii dense,1883333.333,9.06E-05,NA,515,2.50E-02,10000,NA,170,NA,NA,burst and dense coupons,Set Y.xlsx,153,16,2,NA,NA,NA,170.7070707,NA,5.36E-07
+Y,K,11,NA,132000,yes,yes,yes,220000,spizizenii sparse,188000,0.70212766,2,1030,7.00E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,119,13,NA,132000,NA,5.37E-06
+Y,KK,39,NA,85.85858586,yes,yes,yes,220000,spizizenii dense,1883333.333,4.56E-05,NA,515,3.50E-02,10000,NA,170,NA,NA,burst and dense coupons,Set Y.xlsx,78,7,0,0,0,NA,85.85858586,NA,5.36E-07
+Y,L,12,NA,234000,yes,yes,yes,220000,spizizenii sparse,188000,1.244680851,3,1030,0.02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,212,22,NA,234000,NA,5.37E-06
+Y,LL,40,NA,67.67676768,yes,yes,yes,220000,spizizenii dense,1883333.333,3.59E-05,NA,515,4.50E-02,10000,NA,170,NA,NA,burst and dense coupons,Set Y.xlsx,66,1,3,NA,NA,NA,67.67676768,NA,5.36E-07
+Y,M,13,NA,217000,yes,yes,yes,220000,spizizenii sparse,188000,1.154255319,3,1030,2.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,192,25,NA,217000,NA,5.37E-06
+Y,MM,41,NA,14.14141414,yes,yes,yes,220000,spizizenii dense,1883333.333,7.51E-06,NA,515,5.50E-02,10000,NA,170,NA,NA,burst and dense coupons,Set Y.xlsx,9,5,0,0,0,NA,14.14141414,NA,5.36E-07
+Y,N,14,NA,180000,yes,yes,yes,220000,spizizenii sparse,188000,0.957446809,3,1030,0.03,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,154,26,NA,180000,NA,5.37E-06
+Y,NN,42,NA,1320000,no,yes,yes,220000,spizizenii dense,1883333.333,0.700884956,NA,NA,NA,NA,NA,NA,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,tntc,121,11,1320000,NA,5.36E-07
+Y,NN,43,NA,2330000,no,yes,yes,220000,spizizenii dense,1883333.333,1.237168142,NA,NA,NA,NA,NA,NA,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,tntc,208,25,2330000,NA,5.36E-07
+Y,NN,44,NA,2.00E+06,no,yes,yes,220000,spizizenii dense,1883333.333,1.061946903,NA,NA,NA,NA,NA,NA,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,tntc,169,31,2.00E+06,NA,5.36E-07
+Y,O,15,NA,197000,yes,yes,yes,220000,spizizenii sparse,188000,1.04787234,3,1030,3.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,173,24,NA,197000,NA,5.37E-06
+Y,OO,45,NA,3010.10101,yes,yes,yes,220000,subtilis dense,34612794.61,8.70E-05,NA,515,2.50E-02,10000,NA,170,NA,NA,burst and dense coupons,Set Y.xlsx,NA,270,28,3,1,0,3010.10101,NA,2.92E-08
+Y,P,16,NA,199000,yes,yes,yes,220000,spizizenii sparse,188000,1.058510638,3,1030,0.04,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,176,23,NA,199000,NA,5.37E-06
+Y,PP,46,NA,2353.535354,yes,yes,yes,220000,subtilis dense,34612794.61,6.80E-05,NA,515,4.50E-02,10000,NA,170,NA,NA,burst and dense coupons,Set Y.xlsx,tntc,207,26,2,NA,NA,2353.535354,NA,2.92E-08
+Y,PP,47,NA,10.11235955,yes,yes,yes,220000,subtilis dense,34612794.61,2.92E-07,NA,515,4.50E-02,10000,NA,170,NA,NA,burst and dense coupons,Set Y.xlsx,7,2,1,0,NA,NA,10.11235955,NA,2.92E-08
+Y,Q,17,NA,114000,yes,yes,yes,220000,spizizenii sparse,188000,0.606382979,3,1030,4.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,tntc,103,11,NA,114000,NA,5.37E-06
+Y,QQ,48,NA,30909090.91,no,yes,yes,220000,subtilis dense,34612794.61,0.892996109,NA,NA,NA,NA,NA,NA,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,NA,NA,273,30909090.91,NA,2.92E-08
+Y,QQ,49,NA,36969696.97,no,yes,yes,220000,subtilis dense,34612794.61,1.068093385,NA,NA,NA,NA,NA,NA,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,NA,NA,322,36969696.97,NA,2.92E-08
+Y,QQ,50,NA,35959595.96,no,yes,yes,220000,subtilis dense,34612794.61,1.038910506,NA,NA,NA,NA,NA,NA,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,NA,tntc,321,35959595.96,NA,2.92E-08
+Y,R,18,NA,110000,yes,yes,yes,220000,spizizenii sparse,188000,0.585106383,3,1030,0.05,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,tntc,tntc,94,16,NA,110000,NA,5.37E-06
+Y,RR,51,NA,3,no,no,yes,220000,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,burst and dense coupons,Set Y.xlsx,3,NA,NA,NA,NA,NA,3,NA,NA
+Y,RR,52,NA,0,no,no,yes,220000,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,burst and dense coupons,Set Y.xlsx,0,NA,NA,NA,NA,NA,0,NA,NA
+Y,RR,53,NA,2,no,no,yes,220000,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,burst and dense coupons,Set Y.xlsx,2,NA,NA,NA,NA,NA,2,NA,NA
+Y,S,19,NA,250000,yes,yes,yes,220000,spizizenii sparse,188000,1.329787234,3,1030,5.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,226,24,NA,250000,NA,5.37E-06
+Y,T,20,NA,205000,yes,yes,yes,220000,spizizenii sparse,188000,1.090425532,3,1030,0.06,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,183,22,NA,205000,NA,5.37E-06
+Y,U,21,NA,93000,yes,yes,yes,220000,spizizenii sparse,188000,0.494680851,3,1030,6.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,tntc,tntc,84,9,NA,93000,NA,5.37E-06
+Y,V,22,NA,86000,yes,yes,yes,220000,spizizenii sparse,188000,0.457446809,3,1030,7.00E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,tntc,tntc,77,9,NA,86000,NA,5.37E-06
+Y,W,23,NA,225000,yes,yes,yes,220000,spizizenii sparse,188000,1.196808511,4,1030,0.02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,196,29,NA,225000,NA,5.37E-06
+Y,X,24,NA,241000,yes,yes,yes,220000,spizizenii sparse,188000,1.281914894,4,1030,2.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,214,27,NA,241000,NA,5.37E-06
+Y,Y,25,NA,232000,yes,yes,yes,220000,spizizenii sparse,188000,1.234042553,4,1030,0.03,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,218,14,NA,232000,NA,5.37E-06
+Y,Z,26,NA,201000,yes,yes,yes,220000,spizizenii sparse,188000,1.069148936,4,1030,3.50E-02,10000,NA,470,NA,NA,burst and dense coupons,Set Y.xlsx,NA,NA,NA,174,27,NA,201000,NA,5.37E-06
