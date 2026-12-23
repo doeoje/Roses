@@ -362,7 +362,7 @@ def MHZ_burst(treatments,limits_of_detection):
     burst_2 = []
     burst_3 = []
     burst_4 = []
-
+    burst_1 = []
     for treatment in treatments:
         if treatment[Treatment.SET.value] == 'Y' and treatment[Treatment.WAVELENGTH.value] == '1030':
             if treatment[Treatment.BURST.value] == '2':
@@ -371,13 +371,19 @@ def MHZ_burst(treatments,limits_of_detection):
                 burst_3.append(treatment)
             elif treatment[Treatment.BURST.value] == '4':
                 burst_4.append(treatment)
-    
+        if treatment[Treatment.SET.value] == 'S' and treatment[Treatment.PULSE_COUNT.value] == '10000':
+            burst_1.append(treatment)
 
+        
+    
+    
+    fluences_1, mean_1, sd_1 = get_mean_and_max_and_min(burst_1)
     fluences_2, mean_2, sd_2 = get_mean_and_max_and_min(burst_2)
     fluences_3, mean_3, sd_3 = get_mean_and_max_and_min(burst_3)
     fluences_4, mean_4, sd_4 = get_mean_and_max_and_min(burst_4)
 
     fig, ax = plt.subplots()
+    ax.errorbar(fluences_1,mean_1,sd_1,linestyle='--',marker='d', label='1 Pulses per Burst',capsize=3,markerfacecolor='none')
     ax.errorbar(fluences_2,mean_2,sd_2,linestyle='-',marker='o', label='2 Pulses per Burst',capsize=3)
     ax.errorbar(fluences_3,mean_3,sd_3,linestyle='-',marker='s', label='3 Pulses per Burst',capsize=3)
     ax.errorbar(fluences_4,mean_4,sd_4,linestyle='-',marker='^', label='4 Pulses per Burst',capsize=3)
@@ -385,6 +391,6 @@ def MHZ_burst(treatments,limits_of_detection):
     ax.set_yscale('log')
     ax.set_xlabel(r'Peak Fluence (J/cm$^2$)')
     ax.set_ylabel('Survival Fraction')
-    ax.set_ybound(1e-1,10)
+    ax.set_ybound(1e-2,10)
     ax.legend(loc='center left', bbox_to_anchor=(1.02,.5),)
     fig.savefig(f'plots/MHZ_burst.tiff',bbox_inches='tight')

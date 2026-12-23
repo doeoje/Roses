@@ -1,4 +1,10 @@
 Set,Species,Limit of Detection
+S,pumilus,220000
+S,Subtilis,866666.6666666666
+S,spizizenii,220000
+S,pumilus dense,220000
+S,pumilus sparse,220000
+S,spizizenii sparse,220000
 T,pumilus,220000
 T,Subtilis,160666.66666666666
 T,spizizenii,220000
